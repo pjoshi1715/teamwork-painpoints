@@ -1,0 +1,31 @@
+{
+  "name": "team-dynamics-cli",
+  "version": "1.0.0",
+  "description": "CLI tool for analyzing team dynamics and identifying potential pain points",
+  "main": "dist/index.js",
+  "bin": {
+    "team-dynamics": "./dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "ts-node src/index.ts"
+  },
+  "keywords": [
+    "team-dynamics",
+    "collaboration",
+    "cli"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "inquirer": "^8.2.5",
+    "chalk": "^4.1.2"
+  },
+  "devDependencies": {
+    "@types/inquirer": "^8.2.6",
+    "@types/node": "^20.0.0",
+    "typescript": "^5.0.0",
+    "ts-node": "^10.9.1"
+  }
+}
